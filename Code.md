@@ -1,4 +1,4 @@
-# :ice_cube: Property Sorting Rule
+# 🧊 Property Sorting Rule
 
 1. 변수 순서는 아래와 같습니다.
 ```
